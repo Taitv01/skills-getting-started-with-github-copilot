@@ -74,6 +74,45 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.participants-heading {
+  margin-top: 12px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.participants-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.participant {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.participant-email {
+  overflow-wrap: anywhere;
+}
+
+.participants-empty {
+  color: #666;
+  font-style: italic;
+}
+
+button.delete-participant {
+  flex-shrink: 0;
+  padding: 6px 10px;
+  font-size: 14px;
+  background-color: #b71c1c;
+}
+
+button.delete-participant:hover {
+  background-color: #d32f2f;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
